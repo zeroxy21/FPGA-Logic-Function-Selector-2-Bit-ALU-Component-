@@ -57,7 +57,12 @@ The following mapping is used in the `Basys3_Master.xdc` file:
 * **:** Switch `SW1` (Pin V16)
 * **:** Switch `SW14` (Pin T1)
 * **:** Switch `SW15` (Pin R2)
-* **:** LED `LD0` (Pin U16)
+* **:** LED `LD0` (Pin L1)
+* **:** LED `LD1` (Pin P1)
+* **:** LED `LD2` (Pin N3)
+* **:** LED `LD3` (Pin P3)
+* **:** LED `LD4` (Pin U3)
+
 
 ### Steps to Implement:
 
