@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "8" -L "xil_defaultlib" -L "secureip" --snapshot "logic_selector_behav" "xil_defaultlib.logic_selector" -log "elaborate.log" 

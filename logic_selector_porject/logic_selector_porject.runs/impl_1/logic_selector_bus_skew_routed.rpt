@@ -1,0 +1,16 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
+| Date         : Mon Dec 22 15:53:47 2025
+| Host         : agheles-Vivobook-ASUSLaptop-X1404ZA-X1404ZA running 64-bit Linux Mint 22.2
+| Command      : report_bus_skew -warn_on_violation -file logic_selector_bus_skew_routed.rpt -pb logic_selector_bus_skew_routed.pb -rpx logic_selector_bus_skew_routed.rpx
+| Design       : logic_selector
+| Device       : 7a35t-cpg236
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Bus Skew Report
+
+No bus skew constraints
+

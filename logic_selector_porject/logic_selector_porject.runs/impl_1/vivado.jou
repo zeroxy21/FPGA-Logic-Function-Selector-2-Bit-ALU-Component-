@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:36:09 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Mon Dec 22 15:54:09 2025
+# Process ID: 133813
+# Current directory: /home/agheles/Documents/Ensea/projet/FPGA-Logic-Function-Selector-2-Bit-ALU-Component-/logic_selector_porject/logic_selector_porject.runs/impl_1
+# Command line: vivado -log logic_selector.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source logic_selector.tcl -notrace
+# Log file: /home/agheles/Documents/Ensea/projet/FPGA-Logic-Function-Selector-2-Bit-ALU-Component-/logic_selector_porject/logic_selector_porject.runs/impl_1/logic_selector.vdi
+# Journal file: /home/agheles/Documents/Ensea/projet/FPGA-Logic-Function-Selector-2-Bit-ALU-Component-/logic_selector_porject/logic_selector_porject.runs/impl_1/vivado.jou
+# Running On        :agheles-Vivobook-ASUSLaptop-X1404ZA-X1404ZA
+# Platform          :Linuxmint
+# Operating System  :Linux Mint 22.2
+# Processor Detail  :12th Gen Intel(R) Core(TM) i5-1235U
+# CPU Frequency     :1962.440 MHz
+# CPU Physical cores:10
+# CPU Logical cores :12
+# Host memory       :16448 MB
+# Swap memory       :2147 MB
+# Total Virtual     :18595 MB
+# Available Virtual :9536 MB
+#-----------------------------------------------------------
+source logic_selector.tcl -notrace

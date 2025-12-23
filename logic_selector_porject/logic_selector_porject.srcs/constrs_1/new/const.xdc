@@ -1,0 +1,10 @@
+set_property DRIVE 12 [get_ports S]
+set_property SLEW SLOW [get_ports S]
+set_property PACKAGE_PIN L1 [get_ports S]
+set_property PACKAGE_PIN R2 [get_ports A]
+set_property PACKAGE_PIN T1 [get_ports B]
+set_property PACKAGE_PIN U1 [get_ports {I[1]}]
+set_property PACKAGE_PIN W2 [get_ports {I[0]}]
+
+set_property IOSTANDARD LVCMOS33 [get_ports {I[1]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {I[0]}]

@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="agheles" Host="agheles-Vivobook-ASUSLaptop-X1404ZA-X1404ZA" Pid="125160" HostCore="12" HostMemory="16062752">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="agheles" Host="agheles-Vivobook-ASUSLaptop-X1404ZA-X1404ZA" Pid="128026" HostCore="12" HostMemory="16062752">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="agheles" Host="agheles-Vivobook-ASUSLaptop-X1404ZA-X1404ZA" Pid="128262" HostCore="12" HostMemory="16062752">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="agheles" Host="agheles-Vivobook-ASUSLaptop-X1404ZA-X1404ZA" Pid="129345" HostCore="12" HostMemory="16062752">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="agheles" Host="agheles-Vivobook-ASUSLaptop-X1404ZA-X1404ZA" Pid="131153" HostCore="12" HostMemory="16062752">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="agheles" Host="agheles-Vivobook-ASUSLaptop-X1404ZA-X1404ZA" Pid="133741" HostCore="12" HostMemory="16062752">
+    </Process>
+</ProcessHandle>
