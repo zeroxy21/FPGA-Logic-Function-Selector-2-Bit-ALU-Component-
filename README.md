@@ -29,6 +29,7 @@ The circuit selects one of four logic operations based on a 2-bit selector ().
 ---
 
 ## 2. Simulation (Verification)
+<img width="1068" height="721" alt="simulation" src="https://github.com/user-attachments/assets/ba7badb2-f172-4329-9763-7146ce21a888" />
 
 Before deploying to hardware, the design is verified using a VHDL testbench.
 
@@ -44,6 +45,7 @@ Before deploying to hardware, the design is verified using a VHDL testbench.
 ---
 
 ## 3. Implementation (Hardware)
+<img width="1216" height="623" alt="schematics" src="https://github.com/user-attachments/assets/a8b30ab3-3ac5-473e-b818-ace453b086c1" />
 
 To run this on your Basys 3, we map the VHDL ports to the physical pins of the FPGA.
 
@@ -73,3 +75,5 @@ The following mapping is used in the `Basys3_Master.xdc` file:
 * `/constraints`: Contains the `.xdc` file for the Basys 3 board.
 
 ---
+
+link to the video demo : https://youtube.com/shorts/GPeJ7-EZ8wI?si=AEq6Fg9GM38RQ9Hs
