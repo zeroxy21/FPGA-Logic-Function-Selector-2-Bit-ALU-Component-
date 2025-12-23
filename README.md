@@ -62,7 +62,7 @@ The following mapping is used in the `Basys3_Master.xdc` file:
 * **:** LED `LD2` (Pin N3)
 * **:** LED `LD3` (Pin P3)
 * **:** LED `LD4` (Pin U3)
-
+Each LED shows the state of the switch and the last one shows the result of the component LD(4)
 
 ### Steps to Implement:
 
